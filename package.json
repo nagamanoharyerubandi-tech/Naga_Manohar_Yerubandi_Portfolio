@@ -1,0 +1,11 @@
+{
+  "name": "manohar-portfolio",
+  "version": "1.0.0",
+  "description": "Professional Full Stack Developer Portfolio for Naga Manohar Yerubandi",
+  "main": "serve.js",
+  "scripts": {
+    "start": "node serve.js"
+  },
+  "author": "Naga Manohar Yerubandi",
+  "license": "MIT"
+}

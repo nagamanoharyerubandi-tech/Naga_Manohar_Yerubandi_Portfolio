@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a101d"/>
+      <stop offset="50%" stop-color="#0d1b2e"/>
+      <stop offset="100%" stop-color="#070c14"/>
+    </linearGradient>
+    <linearGradient id="accent-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#0072ff"/>
+    </linearGradient>
+    <linearGradient id="accent-purple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="card-surface" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14213d" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#0d1726" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="glow-cyan" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" rx="16" fill="url(#bg-grad-1)"/>
+  
+  <!-- Subtle Grid lines -->
+  <g stroke="#00f0ff" stroke-opacity="0.07" stroke-width="1">
+    <line x1="0" y1="50" x2="800" y2="50"/>
+    <line x1="0" y1="100" x2="800" y2="100"/>
+    <line x1="0" y1="150" x2="800" y2="150"/>
+    <line x1="0" y1="200" x2="800" y2="200"/>
+    <line x1="0" y1="250" x2="800" y2="250"/>
+    <line x1="0" y1="300" x2="800" y2="300"/>
+    <line x1="0" y1="350" x2="800" y2="350"/>
+    <line x1="0" y1="400" x2="800" y2="400"/>
+    <line x1="0" y1="450" x2="800" y2="450"/>
+    <line x1="80" y1="0" x2="80" y2="500"/>
+    <line x1="160" y1="0" x2="160" y2="500"/>
+    <line x1="240" y1="0" x2="240" y2="500"/>
+    <line x1="320" y1="0" x2="320" y2="500"/>
+    <line x1="400" y1="0" x2="400" y2="500"/>
+    <line x1="480" y1="0" x2="480" y2="500"/>
+    <line x1="560" y1="0" x2="560" y2="500"/>
+    <line x1="640" y1="0" x2="640" y2="500"/>
+    <line x1="720" y1="0" x2="720" y2="500"/>
+  </g>
+
+  <!-- Window Header Bar -->
+  <rect x="0" y="0" width="800" height="42" fill="#0b1322" rx="16"/>
+  <rect x="0" y="30" width="800" height="12" fill="#0b1322"/>
+  <circle cx="28" cy="21" r="5" fill="#ef4444"/>
+  <circle cx="46" cy="21" r="5" fill="#f59e0b"/>
+  <circle cx="64" cy="21" r="5" fill="#10b981"/>
+  
+  <text x="400" y="26" text-anchor="middle" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" letter-spacing="1">
+    CIVIC-ADMIN // PORTAL // DJANGO + MYSQL + CHART.JS
+  </text>
+  <rect x="700" y="14" width="70" height="14" rx="7" fill="#10b981" fill-opacity="0.2"/>
+  <circle cx="710" cy="21" r="3" fill="#10b981"/>
+  <text x="736" y="25" text-anchor="middle" fill="#34d399" font-family="sans-serif" font-size="9" font-weight="bold">ONLINE</text>
+
+  <!-- Left Sidebar / Navigation -->
+  <rect x="20" y="60" width="160" height="415" rx="10" fill="#0c1728" stroke="#1e293b" stroke-width="1"/>
+  <text x="35" y="92" fill="#00f0ff" font-family="sans-serif" font-size="12" font-weight="bold" letter-spacing="1">CIVIC DESK</text>
+  
+  <!-- Sidebar Menu Items -->
+  <rect x="28" y="115" width="144" height="32" rx="6" fill="#00f0ff" fill-opacity="0.15" stroke="#00f0ff" stroke-width="1"/>
+  <text x="42" y="136" fill="#00f0ff" font-family="sans-serif" font-size="12" font-weight="bold">📊 Dashboard</text>
+  
+  <text x="42" y="176" fill="#94a3b8" font-family="sans-serif" font-size="12">📍 Issue Feed</text>
+  <text x="42" y="214" fill="#94a3b8" font-family="sans-serif" font-size="12">📷 Geotag Reports</text>
+  <text x="42" y="252" fill="#94a3b8" font-family="sans-serif" font-size="12">⚡ Duplicate AI</text>
+  <text x="42" y="290" fill="#94a3b8" font-family="sans-serif" font-size="12">👥 Citizens</text>
+  <text x="42" y="328" fill="#94a3b8" font-family="sans-serif" font-size="12">🛡️ Admin Role</text>
+  
+  <rect x="28" y="405" width="144" height="54" rx="8" fill="#07101e" stroke="#1e3a5f" stroke-width="1"/>
+  <circle cx="46" cy="432" r="10" fill="#2563eb"/>
+  <text x="64" y="428" fill="#e2e8f0" font-family="sans-serif" font-size="11" font-weight="600">Admin Session</text>
+  <text x="64" y="442" fill="#64748b" font-family="sans-serif" font-size="10">Aditya Zone #04</text>
+
+  <!-- Top Metrics Bar -->
+  <g transform="translate(198, 60)">
+    <!-- Metric 1 -->
+    <rect x="0" y="0" width="138" height="74" rx="8" fill="url(#card-surface)" stroke="#1e3a5f" stroke-width="1"/>
+    <text x="14" y="24" fill="#94a3b8" font-family="sans-serif" font-size="10">TOTAL REPORTS</text>
+    <text x="14" y="52" fill="#ffffff" font-family="sans-serif" font-size="22" font-weight="bold">1,428</text>
+    <text x="96" y="52" fill="#10b981" font-family="sans-serif" font-size="11" font-weight="bold">+14%</text>
+
+    <!-- Metric 2 -->
+    <rect x="148" y="0" width="138" height="74" rx="8" fill="url(#card-surface)" stroke="#1e3a5f" stroke-width="1"/>
+    <text x="162" y="24" fill="#94a3b8" font-family="sans-serif" font-size="10">DUPLICATES FILTERED</text>
+    <text x="162" y="52" fill="#00f0ff" font-family="sans-serif" font-size="22" font-weight="bold" filter="url(#glow-cyan)">384</text>
+    <text x="246" y="52" fill="#38bdf8" font-family="sans-serif" font-size="11" font-weight="bold">Smart</text>
+
+    <!-- Metric 3 -->
+    <rect x="296" y="0" width="138" height="74" rx="8" fill="url(#card-surface)" stroke="#1e3a5f" stroke-width="1"/>
+    <text x="310" y="24" fill="#94a3b8" font-family="sans-serif" font-size="10">RESOLVED TICKETS</text>
+    <text x="310" y="52" fill="#34d399" font-family="sans-serif" font-size="22" font-weight="bold">1,044</text>
+    <text x="394" y="52" fill="#34d399" font-family="sans-serif" font-size="11">73.1%</text>
+
+    <!-- Metric 4 -->
+    <rect x="444" y="0" width="138" height="74" rx="8" fill="url(#card-surface)" stroke="#1e3a5f" stroke-width="1"/>
+    <text x="458" y="24" fill="#94a3b8" font-family="sans-serif" font-size="10">AVG RESOLUTION</text>
+    <text x="458" y="52" fill="#f59e0b" font-family="sans-serif" font-size="22" font-weight="bold">32 hrs</text>
+  </g>
+
+  <!-- Main Chart Card (Chart.js visualization mockup) -->
+  <rect x="198" y="146" width="370" height="195" rx="10" fill="url(#card-surface)" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="216" y="174" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="bold">Analytics: Civic Issue Velocity &amp; Resolution</text>
+  <text x="216" y="190" fill="#64748b" font-family="sans-serif" font-size="10">Interactive Chart.js data pipeline synced with MySQL</text>
+  
+  <!-- Chart visual -->
+  <line x1="220" y1="310" x2="540" y2="310" stroke="#334155" stroke-width="1"/>
+  <line x1="220" y1="265" x2="540" y2="265" stroke="#1e293b" stroke-dasharray="3 3"/>
+  <line x1="220" y1="220" x2="540" y2="220" stroke="#1e293b" stroke-dasharray="3 3"/>
+  
+  <!-- Wave area chart -->
+  <path d="M 230 300 Q 270 240, 310 270 T 390 220 T 470 250 T 530 200 L 530 310 L 230 310 Z" fill="#00f0ff" fill-opacity="0.12"/>
+  <path d="M 230 300 Q 270 240, 310 270 T 390 220 T 470 250 T 530 200" fill="none" stroke="#00f0ff" stroke-width="2.5"/>
+  <circle cx="390" cy="220" r="4" fill="#00f0ff"/>
+  <circle cx="530" cy="200" r="4" fill="#00f0ff"/>
+  
+  <!-- Secondary bar line -->
+  <rect x="250" y="275" width="12" height="35" rx="3" fill="#2563eb" fill-opacity="0.8"/>
+  <rect x="330" y="245" width="12" height="65" rx="3" fill="#2563eb" fill-opacity="0.8"/>
+  <rect x="410" y="230" width="12" height="80" rx="3" fill="#2563eb" fill-opacity="0.8"/>
+  <rect x="490" y="210" width="12" height="100" rx="3" fill="#2563eb" fill-opacity="0.8"/>
+  <text x="228" y="324" fill="#64748b" font-family="sans-serif" font-size="9">Roads</text>
+  <text x="312" y="324" fill="#64748b" font-family="sans-serif" font-size="9">Drainage</text>
+  <text x="398" y="324" fill="#64748b" font-family="sans-serif" font-size="9">Lighting</text>
+  <text x="478" y="324" fill="#64748b" font-family="sans-serif" font-size="9">Sanitation</text>
+
+  <!-- Right Map / Geotag Card -->
+  <rect x="580" y="146" width="200" height="195" rx="10" fill="url(#card-surface)" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="594" y="174" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="bold">Geotag Photo Tracker</text>
+  <text x="594" y="190" fill="#64748b" font-family="sans-serif" font-size="9">GPS Coordinates Verified</text>
+  
+  <!-- Stylized mini map -->
+  <rect x="594" y="202" width="172" height="125" rx="6" fill="#060c17" stroke="#1e293b"/>
+  <!-- Map roads -->
+  <path d="M 594 250 C 640 240, 680 270, 766 260" stroke="#1e3a5f" stroke-width="4" fill="none"/>
+  <path d="M 670 202 L 685 327" stroke="#1e3a5f" stroke-width="3" fill="none"/>
+  <path d="M 610 215 L 750 315" stroke="#1e3a5f" stroke-width="2" fill="none"/>
+  
+  <!-- Geotag Pin Pulse -->
+  <circle cx="678" cy="254" r="14" fill="#00f0ff" fill-opacity="0.2"/>
+  <circle cx="678" cy="254" r="7" fill="#00f0ff" stroke="#ffffff" stroke-width="1.5" filter="url(#glow-cyan)"/>
+  <text x="696" y="258" fill="#00f0ff" font-family="sans-serif" font-size="9" font-weight="bold">LAT 17.00° N</text>
+
+  <!-- Bottom Live Issue Activity Table -->
+  <rect x="198" y="352" width="582" height="123" rx="10" fill="url(#card-surface)" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="216" y="376" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="bold">Recent Verified Municipal Reports</text>
+  
+  <!-- Row 1 -->
+  <rect x="216" y="388" width="546" height="34" rx="6" fill="#0c1726"/>
+  <text x="228" y="409" fill="#e2e8f0" font-family="sans-serif" font-size="11">#REP-8041 Water Main Leakage</text>
+  <rect x="440" y="396" width="70" height="18" rx="9" fill="#0284c7" fill-opacity="0.2"/>
+  <text x="475" y="409" text-anchor="middle" fill="#38bdf8" font-family="sans-serif" font-size="9" font-weight="bold">IN PROGRESS</text>
+  <text x="560" y="409" fill="#64748b" font-family="sans-serif" font-size="10">Aditya Campus Rd</text>
+  <text x="710" y="409" fill="#10b981" font-family="sans-serif" font-size="10" font-weight="bold">Geotagged ✓</text>
+
+  <!-- Row 2 -->
+  <rect x="216" y="428" width="546" height="34" rx="6" fill="#0c1726"/>
+  <text x="228" y="449" fill="#e2e8f0" font-family="sans-serif" font-size="11">#REP-8039 Streetlight Replacement</text>
+  <rect x="440" y="436" width="70" height="18" rx="9" fill="#059669" fill-opacity="0.2"/>
+  <text x="475" y="449" text-anchor="middle" fill="#34d399" font-family="sans-serif" font-size="9" font-weight="bold">RESOLVED</text>
+  <text x="560" y="449" fill="#64748b" font-family="sans-serif" font-size="10">Ward 12 South</text>
+  <text x="710" y="449" fill="#10b981" font-family="sans-serif" font-size="10" font-weight="bold">Geotagged ✓</text>
+</svg>
